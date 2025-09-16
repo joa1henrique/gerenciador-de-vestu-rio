@@ -1,0 +1,15 @@
+# Pastas de build
+bin/
+out/
+target/
+
+# IDEs
+*.classpath
+*.project
+.settings/
+.idea/
+*.iml
+
+# Arquivos temporários
+*.log
+*.tmp
